@@ -6,5 +6,6 @@
         "cmd": "folio diary build"
       }
     ]
-  }
+  },
+  "liveServer.settings.port": 5501
 }
